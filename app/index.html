@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueLow Ten — the 10 best verified Black Friday lows</title>
+<meta name="description" content="A ranked countdown of the 10 best verified Black Friday deals, plus 48 checked deals with real prices, stores and sources. Checked 28 Nov 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="brand"><span class="logo">TRUELOW</span><span class="tag">Black Friday, checked for real</span></div>
+  <nav><a href="#top">Top 10</a><a href="#compare">Compared</a><a href="#/grid">All deals</a></nav>
+</header>
+
+<main id="home-view">
+  <section class="hero" id="top">
+    <p class="kicker">Black Friday · 28 Nov 2026 · prices checked today</p>
+    <h1>The TrueLow <span>Ten</span></h1>
+    <p class="lede">The ten deepest verified price drops of the weekend, ranked by deal score — every price checked today.</p>
+    <div class="stats">
+      <div><b id="stat-deals">–</b><span>deals checked</span></div>
+      <div><b id="stat-lows">–</b><span>verified new lows</span></div>
+      <div><b id="stat-best">–</b><span>deepest cut</span></div>
+      <div><b id="stat-saved">–</b><span>total savings</span></div>
+    </div>
+    <p class="top-label"><span id="top10-count"></span> · score = depth of cut + cash saved + new-low bonus</p>
+    <div id="top10" class="top10"></div>
+  </section>
+
+  <section class="compare" id="compare">
+    <h2>Same product, different store — who’s cheapest?</h2>
+    <p class="section-sub">Six products checked at two or more stores. The cheapest price is flagged.</p>
+    <div id="compare-strip" class="compare-strip"></div>
+  </section>
+
+  <section class="finder" id="finder">
+    <h2>All 48 checked deals</h2>
+    <p class="section-sub">Search, filter and sort. Every card shows the sale price, the usual price, the discount, the store link and when it was checked.</p>
+    <div class="controls">
+      <input id="f-search" type="search" placeholder="Search products, stores…" aria-label="Search deals">
+      <label>Category <select id="f-category"></select></label>
+      <label>Store <select id="f-store"></select></label>
+      <label>Min. discount <select id="f-min">
+        <option value="0">Any</option><option value="20">20%+</option><option value="30">30%+</option>
+        <option value="40">40%+</option><option value="50">50%+</option><option value="60">60%+</option>
+      </select></label>
+      <label>Sort <select id="f-sort">
+        <option value="score">Best deal score</option><option value="pct">Biggest % off</option>
+        <option value="saved">Most cash saved</option><option value="price">Lowest price</option>
+      </select></label>
+    </div>
+    <p id="result-count" class="result-count"></p>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section class="method">
+    <h2>How a deal earns its verdict</h2>
+    <ul>
+      <li><span class="badge v-new">NEW LOW</span> — the lowest price we could verify for this product this season.</li>
+      <li><span class="badge v-strong">STRONG</span> — a deep, genuine cut on a product worth buying.</li>
+      <li><span class="badge v-routine">ROUTINE</span> — a real discount, but a small one; buy it if you need it anyway.</li>
+    </ul>
+    <p>Every discount % is computed from the sale and usual prices shown — (was − sale) ÷ was — so the maths always adds up. Sources: The Shortcut, Tom’s Guide, CNN Underscored, Wirecutter, PopSci, Hunt4Freebies, TechResearchOnline, PC Guide, This Is Our Bliss, The World Data and the Houston News Network. All 48 deals checked 28 Nov 2026, 07:45 WIB. Prices move fast during Black Friday — confirm at the store before buying.</p>
+  </section>
+</main>
+
+<main id="detail-view" hidden></main>
+
+<footer>
+  <p>TrueLow Ten — an independent deal finder. Not affiliated with any store. Store links go to the store’s own listing for the product.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
